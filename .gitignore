@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project datasets
+data/
+
+# macOS system files
+.DS_Store
+
+# PyTorch model checkpoints
+*.pth
+*.pt
